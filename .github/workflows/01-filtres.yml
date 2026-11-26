@@ -1,0 +1,13 @@
+name: Filtres
+on:
+  push:
+    branches: [main]
+    paths: ["**"]
+  pull_request:
+    types: opened, synchronize, reopened]
+jobs:
+  hello:
+    runs-on: ubunto-latest
+    steps:
+      - name: Afficher un message
+      - run: echo "Déclanché !"
